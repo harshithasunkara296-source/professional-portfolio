@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional Portfolio of SUNKARA HARSHITHA">
+<meta name="keywords" content="Portfolio, HTML5 & CSS3, JavaScript & React, Java">
+<meta name="author" content="SUNKARA HARSHITHA">
+
+<title>SUNKARA HARSHITHA | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#F8FAFC;
+    color:#1F2937;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    background:linear-gradient(135deg,#2563EB,#06B6D4);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+nav{
+    margin-top:25px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#E0F2FE;
+}
+
+/* Container */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+/* Cards */
+section{
+    background:white;
+    padding:30px;
+    margin-bottom:25px;
+    border-radius:16px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+section:hover{
+    transform:translateY(-5px);
+}
+
+h2{
+    color:#2563EB;
+    margin-bottom:15px;
+}
+
+/* Skills */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.skills span{
+    background:#2563EB;
+    color:white;
+    padding:10px 18px;
+    border-radius:25px;
+    font-size:14px;
+}
+
+/* Projects */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:#F8FAFC;
+    border-left:5px solid #2563EB;
+    padding:20px;
+    border-radius:10px;
+}
+
+.project-card h3{
+    color:#2563EB;
+    margin-bottom:10px;
+}
+
+/* Contact Form */
+form input,
+form textarea{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:1px solid #CBD5E1;
+    border-radius:10px;
+}
+
+button{
+    margin-top:15px;
+    background:#2563EB;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1D4ED8;
+}
+
+/* Footer */
+footer{
+    background:#1F2937;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2.2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SUNKARA HARSHITHA</h1>
+    <p>Frontend Developer | React Developer | Java Developer</p>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container">
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! I am <strong>SUNKARA HARSHITHA</strong>, a Computer Science Engineering student
+        passionate about Frontend Development and Java Development. I enjoy creating
+        responsive and user-friendly web applications using HTML5, CSS3, JavaScript,
+        React, and Java. I am continuously learning modern technologies and improving
+        my technical skills to become a successful software developer.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+       <span>Python</span>
+        <span>Java</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                Developed a responsive portfolio website using HTML5, CSS3,
+                JavaScript and modern UI design principles.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Lost & Found Portal</h3>
+            <p>
+                Built a web application for reporting and managing lost and
+                found items using Local Storage and JavaScript.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Hospital Management System</h3>
+            <p>
+                Designed a hospital management website with patient registration
+                forms and validation features.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+
+    <p><strong>B.Tech - Computer Science & Engineering</strong></p>
+    <p>Lakkireddy Balireddy College of Engineering (LBRCE)</p>
+    
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+</div>
+
+
+</body>
+</html>
